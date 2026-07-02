@@ -1,0 +1,115 @@
+{
+  "app": {
+    "name": "ImprovMaster",
+    "tagline": "Tu compañero de impro"
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "favorites": "Favoritos",
+    "menu": "Menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "theme": "Tema",
+    "dark": "Oscuro",
+    "light": "Claro",
+    "switchToLight": "Cambiar a tema claro",
+    "switchToDark": "Cambiar a tema oscuro"
+  },
+  "home": {
+    "subtitle": "Elige una herramienta",
+    "titles": { "title": "Generador de títulos", "desc": "Títulos instantáneos para escenas y funciones" },
+    "alphabet": { "title": "Abecedario", "desc": "Marcador de letras para el juego del abecedario" },
+    "games": { "title": "Biblioteca de juegos", "desc": "Reglas y consejos de juegos de impro" },
+    "scene": { "title": "Constructor de escenas", "desc": "Lugar, personajes, relación y conflicto" }
+  },
+  "common": {
+    "generate": "Generar",
+    "reroll": "Otra vez",
+    "copy": "Copiar",
+    "copied": "Copiado al portapapeles",
+    "copyFailed": "No se pudo copiar",
+    "favorite": "Guardar en favoritos",
+    "favorited": "Guardado en favoritos",
+    "presentation": "Modo presentación",
+    "exitPresentation": "Salir del modo presentación",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "reset": "Reiniciar",
+    "search": "Buscar",
+    "all": "Todos",
+    "remove": "Eliminar",
+    "pressToStart": "Pulsa Generar para empezar"
+  },
+  "titles": {
+    "title": "Generador de títulos",
+    "desc": "Un título para la próxima escena o función, cuando no se lo pedís al público."
+  },
+  "alphabet": {
+    "title": "Abecedario",
+    "desc": "Cada frase empieza por la letra siguiente. Toca para avanzar.",
+    "letters": "{{count}} letras",
+    "startLetter": "Letra inicial",
+    "randomStart": "Inicio aleatorio",
+    "excludeHard": "Saltar letras difíciles ({{letters}})",
+    "wrapped": "¡Vuelta al principio del abecedario!",
+    "progress": "Letra {{current}} de {{total}}",
+    "tapHint": "Toca la letra para avanzar",
+    "settings": "Ajustes"
+  },
+  "games": {
+    "title": "Biblioteca de juegos",
+    "desc": "Reglas, consejos y ejemplos de los juegos del grupo.",
+    "searchPlaceholder": "Buscar juegos…",
+    "noResults": "Ningún juego coincide con tu búsqueda.",
+    "players": "Jugadores",
+    "howToPlay": "Cómo se juega",
+    "tips": "Consejos",
+    "example": "Ejemplo",
+    "openHelper": "Abrir el marcador de letras",
+    "backToLibrary": "Todos los juegos"
+  },
+  "scene": {
+    "title": "Constructor de escenas",
+    "desc": "Todo lo que necesita una escena. Bloquea lo que te guste y regenera el resto.",
+    "fullScene": "Escena completa",
+    "individual": "De uno en uno",
+    "place": "Lugar",
+    "characters": "Personajes",
+    "character": "Personaje",
+    "relationship": "Relación",
+    "objective": "Objetivo / Conflicto",
+    "generateScene": "Crear escena",
+    "rerollUnlocked": "Regenerar libres",
+    "copyAll": "Copiar escena",
+    "lock": "Bloquear {{field}}",
+    "unlock": "Desbloquear {{field}}",
+    "numCharacters": "Número de personajes"
+  },
+  "favorites": {
+    "title": "Favoritos",
+    "empty": "Aún no hay nada guardado. Toca el corazón en cualquier resultado para guardarlo aquí.",
+    "titleKind": "Título",
+    "sceneKind": "Escena"
+  },
+  "about": {
+    "title": "Acerca de",
+    "body": "ImprovMaster es una caja de herramientas sin conexión para funciones y ensayos de impro: generadores aleatorios de títulos y escenas, una biblioteca de juegos y ayudas para usar en escena.\n\nFunciona completamente sin conexión: instálala en tu móvil y todo seguirá funcionando sin internet. Todo el contenido va incluido en la app en archivos de datos sencillos, para que el grupo pueda añadir palabras y juegos fácilmente.",
+    "install": "Consejo: añádela a tu pantalla de inicio para usarla a pantalla completa y sin conexión.",
+    "license": "Código abierto bajo licencia MIT."
+  },
+  "install": {
+    "message": "Instala ImprovMaster en tu móvil: funciona sin conexión",
+    "action": "Instalar",
+    "iosBefore": "Toca",
+    "iosShare": "Compartir",
+    "iosAfter": "y luego «Añadir a pantalla de inicio».",
+    "dismiss": "Cerrar aviso de instalación"
+  },
+  "pwa": {
+    "updateReady": "Hay una nueva versión disponible.",
+    "reload": "Actualizar",
+    "dismiss": "Luego",
+    "offlineReady": "Lista para funcionar sin conexión."
+  }
+}

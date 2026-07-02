@@ -1,0 +1,115 @@
+{
+  "app": {
+    "name": "ImprovMaster",
+    "tagline": "Your improv show companion"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "favorites": "Favorites",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "theme": "Theme",
+    "dark": "Dark",
+    "light": "Light",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
+  },
+  "home": {
+    "subtitle": "Pick a tool",
+    "titles": { "title": "Title Generator", "desc": "Instant show & scene titles" },
+    "alphabet": { "title": "Alphabet Game", "desc": "Letter tracker for the alphabet game" },
+    "games": { "title": "Games Library", "desc": "Rules and tips for improv games" },
+    "scene": { "title": "Scene Builder", "desc": "Place, characters, relationship & conflict" }
+  },
+  "common": {
+    "generate": "Generate",
+    "reroll": "Reroll",
+    "copy": "Copy",
+    "copied": "Copied to clipboard",
+    "copyFailed": "Could not copy",
+    "favorite": "Save to favorites",
+    "favorited": "Saved to favorites",
+    "presentation": "Presentation mode",
+    "exitPresentation": "Exit presentation mode",
+    "back": "Back",
+    "next": "Next",
+    "reset": "Reset",
+    "search": "Search",
+    "all": "All",
+    "remove": "Remove",
+    "pressToStart": "Press Generate to start"
+  },
+  "titles": {
+    "title": "Title Generator",
+    "desc": "A title for the next scene or show, when you don't ask the audience."
+  },
+  "alphabet": {
+    "title": "Alphabet Game",
+    "desc": "Each line starts with the next letter. Tap to advance.",
+    "letters": "{{count}} letters",
+    "startLetter": "Starting letter",
+    "randomStart": "Random start",
+    "excludeHard": "Skip hard letters ({{letters}})",
+    "wrapped": "Back to the start of the alphabet!",
+    "progress": "Letter {{current}} of {{total}}",
+    "tapHint": "Tap the letter to advance",
+    "settings": "Settings"
+  },
+  "games": {
+    "title": "Games Library",
+    "desc": "Rules, tips and examples for the troupe's games.",
+    "searchPlaceholder": "Search games…",
+    "noResults": "No games match your search.",
+    "players": "Players",
+    "howToPlay": "How to play",
+    "tips": "Tips",
+    "example": "Example",
+    "openHelper": "Open the letter tracker",
+    "backToLibrary": "All games"
+  },
+  "scene": {
+    "title": "Scene Builder",
+    "desc": "Everything a scene needs. Lock what you like, reroll the rest.",
+    "fullScene": "Full scene",
+    "individual": "One at a time",
+    "place": "Place",
+    "characters": "Characters",
+    "character": "Character",
+    "relationship": "Relationship",
+    "objective": "Objective / Conflict",
+    "generateScene": "Build scene",
+    "rerollUnlocked": "Reroll unlocked",
+    "copyAll": "Copy scene",
+    "lock": "Lock {{field}}",
+    "unlock": "Unlock {{field}}",
+    "numCharacters": "Number of characters"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "empty": "Nothing saved yet. Tap the heart on any result to keep it here.",
+    "titleKind": "Title",
+    "sceneKind": "Scene"
+  },
+  "about": {
+    "title": "About",
+    "body": "ImprovMaster is an offline toolkit for improv shows and rehearsals: random generators for titles and scenes, a games library, and on-stage helpers.\n\nIt works fully offline — install it on your phone and everything keeps working with no connection. All content is bundled with the app and lives in simple data files, so the troupe can add words and games easily.",
+    "install": "Tip: add it to your home screen for the full-screen, offline experience.",
+    "license": "Open source under the MIT license."
+  },
+  "install": {
+    "message": "Install ImprovMaster on your phone — it works fully offline",
+    "action": "Install",
+    "iosBefore": "Tap",
+    "iosShare": "Share",
+    "iosAfter": "and then “Add to Home Screen”.",
+    "dismiss": "Dismiss install banner"
+  },
+  "pwa": {
+    "updateReady": "A new version is available.",
+    "reload": "Update",
+    "dismiss": "Later",
+    "offlineReady": "Ready to work offline."
+  }
+}
